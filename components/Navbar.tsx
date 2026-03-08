@@ -20,16 +20,16 @@ const Navbar: React.FC<NavbarProps> = ({
 }) => {
   return (
     <nav className="navbar navbar-expand-lg" style={{ 
-      backgroundColor: '#9575e0',  // ✅ PURPLE BACKGROUND
+      backgroundColor: '#9575e0', 
       boxShadow: '0 2px 10px rgba(139, 92, 246, 0.3)'
     }}>
       <div className="container-fluid">
-        {/* LEFT: Shoppy Logo - BLACK TEXT */}
+        
         <Link href="/" className="navbar-brand fw-bold fs-4 text-dark" style={{ color: '#000000 !important' }}>
          Shoppy  🛍️
         </Link>
 
-        {/* CENTER: Main Menu - BLACK TEXT */}
+        
         <div className="navbar-nav mx-auto">
           <Link
             href="/"
@@ -80,9 +80,9 @@ const Navbar: React.FC<NavbarProps> = ({
           </Link>
         </div>
 
-        {/* RIGHT: Cart + Login - BLACK TEXT */}
+        
         <div className="d-flex align-items-center">
-          {/* Cart Button - RIGHT SIDE */}
+          
           <Link
             href="/cart"
             className={`btn btn-outline-dark btn-sm me-3 px-4 py-2 fs-6 fw-medium rounded-pill ${
@@ -112,7 +112,7 @@ const Navbar: React.FC<NavbarProps> = ({
             )}
           </Link>
 
-          {/* Login/Logout */}
+          
           {user.loggedIn ? (
             <>
               <span className="navbar-text text-dark me-3 fs-6 fw-medium">

@@ -3,11 +3,11 @@ import React from "react"
 const About: React.FC = () => {
   return (
     <div className="py-5 bg-light min-vh-100" style={{ 
-      backgroundColor: '#FFF8DC',  // ✅ LIGHT YELLOW
+      backgroundColor: '#FFF8DC',  
       backgroundImage: 'linear-gradient(135deg, #FFF8DC 0%, #FFF2CC 100%)'
     }}>
       <div className="container">
-        {/* Hero Section */}
+    
         <div className="row justify-content-center text-center mb-5 pb-5">
           <div className="col-lg-8">
             <h1 className="display-3 fw-bold text-dark mb-4">
@@ -28,7 +28,7 @@ const About: React.FC = () => {
           </div>
         </div>
 
-        {/* Our Story Section */}
+        
         <div className="row g-5 mb-5">
           <div className="col-lg-6">
             <img 
@@ -58,7 +58,7 @@ const About: React.FC = () => {
           </div>
         </div>
 
-        {/* Why Choose Us */}
+        
         <div className="row g-4 mb-5">
           <h2 className="text-center display-5 fw-bold mb-5">Why Shop at Shoppy?</h2>
           <div className="col-lg-3 col-md-6">
@@ -91,7 +91,7 @@ const About: React.FC = () => {
           </div>
         </div>
 
-        {/* Our Mission */}
+        
         <div className="row g-5 align-items-center mb-5">
           <div className="col-lg-6 order-lg-2">
             <img 
@@ -152,7 +152,7 @@ const About: React.FC = () => {
           </div>
         </div>
 
-        {/* Stats Section */}
+        
         <div className="row text-center g-4 mb-5">
           <div className="col-md-3">
             <div className="display-4 fw-bold text-primary mb-2">10K+</div>
@@ -172,7 +172,7 @@ const About: React.FC = () => {
           </div>
         </div>
 
-        {/* CTA Section */}
+        
         <div className="text-center py-5 bg-white rounded-4 shadow-lg">
           <h2 className="display-5 fw-bold mb-4">Ready to Shop?</h2>
           <p className="lead mb-4">Join thousands of satisfied customers today!</p>

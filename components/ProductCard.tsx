@@ -22,7 +22,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
   return (
     <div className="col-xl-3 col-lg-4 col-md-6 mb-4">
       <div className="card h-100 shadow-sm" style={{ 
-        backgroundColor: '#E8F5E8',  // ✅ PALE GREEN
+        backgroundColor: '#E8F5E8',  
         borderColor: '#A8D5A8',
         transition: 'all 0.3s ease'
       }} 
@@ -44,7 +44,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
             {product.title}
           </h6>
           
-          {/* ✅ PRICE + ADD TO CART SIDE BY SIDE */}
+          
           <div className="d-flex justify-content-between align-items-center mb-3">
             <h5 className="text-success fw-bold mb-0" style={{ fontSize: '1.4rem' }}>
               ${product.price}
@@ -71,7 +71,7 @@ const ProductCard = ({ product }: ProductCardProps) => {
             </button>
           </div>
 
-          {/* ✅ SMALL VIEW DETAILS BUTTON */}
+          
           <Link
             href={`/products/${product.id}`}
             className="btn btn-outline-success btn-sm w-100 mt-auto fw-medium rounded-pill"

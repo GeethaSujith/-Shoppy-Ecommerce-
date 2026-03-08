@@ -3,7 +3,7 @@ import React from "react"
 const Contact: React.FC = () => {
   return (
     <div className="py-5 bg-light min-vh-100" style={{ 
-      backgroundColor: '#FFF8DC',  // ✅ LIGHT YELLOW
+      backgroundColor: '#FFF8DC', 
       backgroundImage: 'linear-gradient(135deg, #FFF8DC 0%, #FFF2CC 100%)'
     }}>
       <div className="container">
@@ -19,7 +19,7 @@ const Contact: React.FC = () => {
             </div>
 
             <div className="row g-5">
-              {/* Contact Info Cards */}
+              
               <div className="col-lg-4">
                 <div className="card h-100 border-0 shadow-lg hover-shadow">
                   <div className="card-body text-center p-5">
@@ -78,7 +78,7 @@ const Contact: React.FC = () => {
               </div>
             </div>
 
-            {/* Contact Form Section */}
+            
             <div className="row mt-5">
               <div className="col-12">
                 <div className="card border-0 shadow-xl">

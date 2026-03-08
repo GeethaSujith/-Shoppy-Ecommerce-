@@ -14,7 +14,7 @@ const Cart: React.FC = () => {
     window.scrollTo(0, 0)
   }, [])
 
-  // ✅ PERFECT CHECKOUT - CLEARS CART AFTER OK CLICK
+  
   const handleCheckout = () => {
     if (totalPrice === 0) {
       alert("Your cart is empty!")

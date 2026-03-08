@@ -42,14 +42,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<UserState>({ loggedIn: false, name: "" })
   const [isHydrated, setIsHydrated] = useState(false)
 
-  // ✅ FIXED: clearCart MOVED INSIDE AppProvider - NOW setCart WORKS!
+  
   const clearCart = () => {
     setCart([])
     localStorage.removeItem("cart")
     console.log("🛒 Cart cleared!")
   }
 
-  // ✅ Load from localStorage IMMEDIATELY on mount
+  
   useEffect(() => {
     if (typeof window === "undefined") return
     
@@ -66,7 +66,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     setIsHydrated(true)
   }, [])
 
-  // ✅ Save to localStorage on every cart change
+  //Save to localStorage on every cart change
   useEffect(() => {
     if (typeof window === "undefined" || !isHydrated) return
     localStorage.setItem("cart", JSON.stringify(cart))
@@ -103,7 +103,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
     removeFromCart,
     totalPrice,
     user,
-    clearCart,  // ✅ NOW WORKS PERFECTLY
+    clearCart,  
     login,
     logout,
   }
